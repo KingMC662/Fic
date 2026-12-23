@@ -8,9 +8,10 @@ enabled: false
 # Simpan barang pemain saat ikut UHC (otomatis saat masuk server), kembalikan saat game selesai
 restore-inventory: true
 
-# solo / team
+# solo / duo / team
 mode: team
-team-size: 4
+team-size: 4   # ukuran maksimal tim di mode team
+duo-size: 2    # ukuran maksimal tim di mode duo
 min-players: 2
 
 # true = regen alami dari bar lapar aktif
